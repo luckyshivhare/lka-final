@@ -1,0 +1,5 @@
+uint32 object_id
+float32 distance_m
+float32 lateral_position_m
+float32 relative_velocity_mps
+float32 confidence

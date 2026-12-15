@@ -1,0 +1,13 @@
+{
+  "folders": [
+    { "name": "a_ws (ROS 2)", "path": "/home/anant/a_ws" },
+    { "name": "LKA-OD (model)", "path": "/mnt/c/Users/anant/LKA-OD" }
+  ],
+  "settings": {
+    "files.exclude": { "**/build": true, "**/install": true, "**/log": true },
+    "python.analysis.extraPaths": [
+      "/opt/ros/humble/lib/python3.10/site-packages",
+      "/home/anant/a_ws/install/a_msgs/local/lib/python3.10/dist-packages"
+    ]
+  }
+}

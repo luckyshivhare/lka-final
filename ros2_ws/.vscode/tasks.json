@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "a_ws: Build all",
+      "type": "shell",
+      "command": "bash",
+      "args": ["-lc", "source /opt/ros/humble/setup.bash && cd ~/a_ws && colcon build"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "LKA: Start bridge + lane mask",
+      "type": "shell",
+      "command": "bash",
+      "args": ["-lc", "source /opt/ros/humble/setup.bash && source ~/a_ws/install/setup.bash && ros2 launch a_bringup sim_lane.launch.py"],
+      "isBackground": true,
+      "presentation": { "panel": "dedicated" },
+      "problemMatcher": []
+    },
+    {
+      "label": "LKA: Stop all",
+      "type": "shell",
+      "command": "bash",
+      "args": ["-lc", "pkill -f '[c]armaker_bridge_node'; pkill -f '[l]ane_detection_node'; pkill -f '[s]im_lane.launch'; echo 'All LKA nodes stopped'"],
+      "problemMatcher": []
+    }
+  ]
+}

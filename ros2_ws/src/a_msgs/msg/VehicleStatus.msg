@@ -1,0 +1,8 @@
+std_msgs/Header header
+float32 actual_steering_position
+float32 actual_speed_mps
+float32 throttle_feedback
+float32 brake_feedback
+bool llc_healthy
+bool can_connected
+uint32 fault_code

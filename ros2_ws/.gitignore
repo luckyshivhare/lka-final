@@ -1,0 +1,7 @@
+build/
+install/
+log/
+test_out/
+test_out/
+__pycache__/
+*.bak

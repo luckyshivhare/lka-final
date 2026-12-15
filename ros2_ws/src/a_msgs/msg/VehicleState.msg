@@ -1,0 +1,7 @@
+std_msgs/Header header
+float32 velocity_x
+float32 velocity_y
+float32 yaw
+float32 yaw_rate
+float32 lateral_acceleration
+float32 longitudinal_acceleration

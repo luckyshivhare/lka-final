@@ -1,0 +1,7 @@
+vehicle:
+  control_rate_hz: 50.0
+  steering_min: 0.0
+  steering_centre: 35.0
+  steering_max: 70.0
+  throttle_max_percent: 100.0
+  brake_max_percent: 100.0
