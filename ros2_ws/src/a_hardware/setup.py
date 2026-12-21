@@ -17,8 +17,9 @@ setup(
     description='aBAJA hardware drivers and IPG CarMaker bridge',
     license='Apache-2.0',
     entry_points={
-        'console_scripts': [
-            'carmaker_bridge_node = a_hardware.carmaker_bridge_node:main',
-        ],
+       'console_scripts': [
+     'carmaker_bridge_node = a_hardware.carmaker_bridge_node:main',
+     'camera_node = a_hardware.camera_node:main',
+     ],
     },
 )

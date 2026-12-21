@@ -23,7 +23,9 @@ setup(
         ],
     },
     entry_points={
-        'console_scripts': [
-        ],
+    'console_scripts': [
+        'stanley_controller = a_control.stanley_controller:main',
+        'test_data_publisher = a_control.test_data_publisher:main',
+       ],
     },
 )
